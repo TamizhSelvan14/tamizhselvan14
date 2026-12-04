@@ -10,7 +10,6 @@ Currently pursuing my **M.S. in Software Engineering** and building things aroun
 - 🧠 Currently exploring **AI systems**, **RAG workflows**, **inference runtimes**, and **observability**
 - 💬 Ask me about **Go, Python, Java, C++, distributed systems, APIs, and DSA**
 - 📫 Reach me at: **tamizhselvangrad0168@gmail.com**
-- 🔗 Connect with me on [LinkedIn](https://www.linkedin.com/in/tamizh-selvan-tech/)
 
 ### Tech I work with
 <p align="left">
@@ -25,7 +24,7 @@ Currently pursuing my **M.S. in Software Engineering** and building things aroun
   <img width="48" height="48" src="https://img.icons8.com/color/48/amazon-web-services.png" alt="AWS"/>
   <img width="48" height="48" src="https://img.icons8.com/color/48/docker.png" alt="Docker"/>
   <img width="48" height="48" src="https://img.icons8.com/color/48/kubernetes.png" alt="Kubernetes"/>
-  <img width="48" height="48" src="https://img.icons8.com/color/48/graphql.png" alt="GraphQL"/>
+  <!-- <img width="48" height="48" src="https://img.icons8.com/color/48/graphql.png" alt="GraphQL"/> -->
 </p>
 
 ### What I'm building
